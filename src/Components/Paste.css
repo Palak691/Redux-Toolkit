@@ -1,0 +1,40 @@
+.paste{
+    /* width: 100vw;
+    height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 12px;
+   
+}
+.btns{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+.btn{
+    background-color: rgb(34, 34, 91);
+    color: white;
+    
+}
+.edit a{
+    text-decoration: none;
+}
+.btn:hover{
+    background-color: rgb(158, 17, 17);
+
+}
+.holder{
+    background-color: rgb(225, 225, 38);
+    margin: 12px;
+    padding: 22px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    border-radius: 12px;
+}

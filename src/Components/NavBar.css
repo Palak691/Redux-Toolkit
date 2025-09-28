@@ -1,0 +1,45 @@
+.container {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100vw;
+}
+
+/* Navbar */
+.nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 3.5rem;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoC7ICYQ73mQurjD-2q6gIEVa8lYXWCMjnGg&s");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.25);
+  padding: 0 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Links */
+.nav a {
+  text-decoration: none;
+  padding: 8px 14px;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 10px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 0.95rem;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.nav a:hover {
+  background-color: #ff4c4c;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.2);
+}
